@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS PAGINA</title>
+    <style>
+        * {
+            margin: 10px;   
+            padding: 5px;
+        }
+        
+        h1 {
+            color: darkorange;
+            font-size: 26px;
+            text-align: center;
+        }
+        
+        .boton-personalizado {
+            background-color: steelblue;
+            width: 90%;
+            border: 2px solid navy;
+            color: #f0f0f0;
+            font-size: 18px;
+            padding: 12px;
+            border-radius: 8px;
+        }
+        
+        #boton-unico {
+            background-color: rgba(255, 99, 71, 0.85);
+            color: white;
+            border: 2px solid darkred;
+            width: 90%;
+            padding: 12px;
+            font-size: 18px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CONTACTO 2025</h1>
+    
+    <label>Nombre:</label>
+    <input type="text" placeholder="Ingrese nombre">
+    
+    <label>Email:</label>
+    <input type="email" placeholder="correo@ejemplo.com">
+    
+    <label>Pais:</label>
+    <select>
+        <option>Ecuador</option>
+        <option>Colombia</option>
+    </select>
+    
+    <label>Sexo:</label>
+    <input type="radio" name="sexo"> Masculino
+    <input type="radio" name="sexo"> Femenino
+    
+    <label>Servicios:</label>
+    <input type="checkbox"> Web
+    <input type="checkbox"> Movil
+    
+    <label>Mensaje:</label>
+    <textarea rows="4"></textarea>
+    
+    <button class="boton-personalizado">ENVIAR</button>
+    <button id="boton-unico">LIMPIAR</button>
+</body>
+</html>

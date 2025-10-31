@@ -1,0 +1,56 @@
+h1 {
+    color: darkgreen;
+    font-size: 28px;
+    text-align: center;
+    text-transform: uppercase;
+    background-color: #e0ffe0;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.texto-personalizado {
+    color: white;
+    background-color: #0078d7;
+    padding: 12px;
+    margin: 8px 0;
+    width: 30%;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8ff;
+    margin: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+input, select, textarea {
+    width: 50%;
+    padding: 6px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin-top: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
